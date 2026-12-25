@@ -1,0 +1,2 @@
+# Alps map: one line type (see ski.txt), labelled with target and SAC grade
+piste:type=skitour {name '${name}'} [0x10f01 resolution 20]
