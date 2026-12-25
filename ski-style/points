@@ -1,0 +1,11 @@
+# --- points file ---
+
+# Slope shading points (grid_res in meters)
+
+sac:slope=45 & sac:slope_res=40 [0x10f15 resolution 16]
+
+sac:slope=40 & sac:slope_res=40 [0x10f16 resolution 16]
+
+sac:slope=35 & sac:slope_res=40 [0x10f17 resolution 16]
+
+sac:slope=30 & sac:slope_res=40 [0x10f18 resolution 16]
