@@ -24,3 +24,9 @@ route=piste & piste:type=skitour [0x10f01 resolution 20]
 
 # Snowshoe styling -> 0x10f04
 piste:type=snowshoe [0x10f04 resolution 20]
+
+# Slope grid as short lines (avoid POI declutter)
+sac:slope=45 [0x10f05 resolution 24]
+sac:slope=40 [0x10f06 resolution 24]
+sac:slope=35 [0x10f07 resolution 24]
+sac:slope=30 [0x10f08 resolution 24]

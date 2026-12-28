@@ -8,3 +8,4 @@
 *.dmg
 /garmin/
 .python-version
+.DS_Store
